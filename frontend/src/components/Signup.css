@@ -1,0 +1,92 @@
+/* Page background */
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.signup-card {
+  background: white;
+  padding: 2.8rem;
+  width: 380px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Headings */
+.signup-card h2 {
+  color: #1e3a8a;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 1.6rem;
+}
+
+/* Inputs */
+.signup-card input,
+.signup-card select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+  font-size: 14px;
+  outline: none;
+}
+
+.signup-card input:focus,
+.signup-card select:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+}
+
+/* Role label */
+.role-label {
+  display: block;
+  margin-top: 1rem;
+  text-align: left;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* Button */
+.signup-card button {
+  width: 100%;
+  margin-top: 1.6rem;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signup-card button:hover {
+  background: #2563eb;
+}
+
+/* Login text */
+.login-text {
+  margin-top: 1.2rem;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}

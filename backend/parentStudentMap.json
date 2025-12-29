@@ -1,0 +1,24 @@
+[
+  {
+    "parentEmail": "parent1@gmail.com",
+    "students": [
+      "student1@gmail.com"
+    ]
+  },
+  {
+    "parentEmail": "parent2@gmail.com",
+    "students": [
+      "student2@gmail.com"
+    ]
+  },
+  {
+    "parentEmail": "parent3@gmail.com",
+    "students": [
+      "student3@gmail.com"
+    ]
+  },
+  {
+    "parentEmail": "parent1@gmail.com",
+    "studentEmail": "student3@gmail.com"
+  }
+]

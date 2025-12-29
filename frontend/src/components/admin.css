@@ -1,0 +1,92 @@
+/* Page background */
+.admin-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.admin-title {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+}
+
+/* Grid layout */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* User card */
+.user-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Email highlight */
+.email {
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+  word-break: break-all;
+}
+
+/* Inputs */
+.input,
+.select {
+  width: 100%;
+  padding: 10px;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+  outline: none;
+  font-size: 14px;
+}
+
+.input:focus,
+.select:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+}
+
+/* Buttons */
+.edit-btn,
+.save-btn {
+  width: 100%;
+  margin-top: 0.8rem;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Edit button */
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+}
+
+/* Save button */
+.save-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #16a34a;
+}

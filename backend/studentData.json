@@ -1,0 +1,101 @@
+[
+  {
+    "email": "student1@gmail.com",
+    "marks": {
+      "Maths": 85,
+      "Physics": 78,
+      "Computer Science": "80",
+      "chemistry": "100",
+      "reval": {
+        "Maths_reval": 1,
+        "Physics_reval": 1,
+        "Computer Science_reval": 0,
+        "chemistry_reval": 0
+      },
+      "approval": {
+        "Maths_approval": 1,
+        "Physics_approval": 1,
+        "Computer Science_approval": 0,
+        "chemistry_approval": 0
+      }
+    },
+    "grades": {
+      "Maths": "A",
+      "Physics": "B+",
+      "Computer Science": "A",
+      "chemistry": "A+"
+    },
+    "attendance": {
+      "Maths": "92%",
+      "Physics": "88%",
+      "Computer Science": "95%",
+      "chemistry": "A+"
+    }
+  },
+  {
+    "email": "student2@gmail.com",
+    "marks": {
+      "Maths": 85,
+      "Physics": 78,
+      "Computer Science": "80",
+      "chemistry": "100",
+      "reval": {
+        "Maths_reval": 0,
+        "Physics_reval": 0,
+        "Computer Science_reval": 0,
+        "chemistry_reval": 0
+      },
+      "approval": {
+        "Maths_approval": 0,
+        "Physics_approval": 0,
+        "Computer Science_approval": 0,
+        "chemistry_approval": 0
+      }
+    },
+    "grades": {
+      "Maths": "A",
+      "Physics": "B+",
+      "Computer Science": "A",
+      "chemistry": "A+"
+    },
+    "attendance": {
+      "Maths": "92%",
+      "Physics": "88%",
+      "Computer Science": "95%",
+      "chemistry": "78"
+    }
+  },
+  {
+    "email": "student3@gmail.com",
+    "marks": {
+      "Maths": 80,
+      "Physics": 78,
+      "Computer Science": "80",
+      "chemistry": "100",
+      "reval": {
+        "Maths_reval": 0,
+        "Physics_reval": 0,
+        "Computer Science_reval": 0,
+        "chemistry_reval": 0
+      },
+      "approval": {
+        "Maths_approval": 0,
+        "Physics_approval": 0,
+        "Computer Science_approval": 0,
+        "chemistry_approval": 0
+      }
+    },
+    "grades": {
+      "Maths": "A",
+      "Physics": "B+",
+      "Computer Science": "A",
+      "chemistry": "A+"
+    },
+    "attendance": {
+      "Maths": "90%",
+      "Physics": "88%",
+      "Computer Science": "95%",
+      "chemistry": "90"
+    }
+  }
+]

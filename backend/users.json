@@ -1,0 +1,62 @@
+[
+  {
+    "email": "student1@gmail.com",
+    "password": "91",
+    "role": "student"
+  },
+  {
+    "email": "admin1@gmail.com",
+    "password": "91",
+    "role": "admin"
+  },
+  {
+    "email": "aadesh@gmail.com",
+    "password": "aadesh",
+    "role": "faculty"
+  },
+  {
+    "email": "parent1@gmail.com",
+    "password": "91",
+    "role": "parent"
+  },
+  {
+    "email": "parent2@gmail.com",
+    "password": "91",
+    "role": "parent"
+  },
+  {
+    "email": "student2@gmail.com",
+    "password": "91",
+    "role": "student"
+  },
+  {
+    "email": "mathsir@gmail.com",
+    "password": "91",
+    "role": "faculty"
+  },
+  {
+    "email": "physir@gmail.com",
+    "password": "910",
+    "role": "faculty"
+  },
+  {
+    "email": "cssir@gmail.com",
+    "password": "91",
+    "role": "faculty"
+  },
+  {
+    "email": "chemsir@gmail.com",
+    "password": "91",
+    "role": "faculty"
+  },
+  {
+    "email": "parent3@gmail.com",
+    "password": "91",
+    "role": "parent"
+  },
+  {
+    "email": "student3@gmail.com",
+    "password": "91",
+    "role": "student"
+  }
+]

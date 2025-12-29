@@ -1,0 +1,9 @@
+[
+  { "code": "MAT101", "name": "Engineering Mathematics", "slot": "A1" },
+  { "code": "PHY101", "name": "Physics", "slot": "B1" },
+  { "code": "CSE101", "name": "Programming in C", "slot": "C1" },
+  { "code": "CHE101", "name": "Chemistry", "slot": "D1" },
+  { "code": "ENG101", "name": "English", "slot": "E1" },
+  { "code": "EEE101", "name": "Basic Electrical", "slot": "F1" },
+  { "code": "MAT102", "name": "Discrete Mathematics", "slot": "G1" }
+]

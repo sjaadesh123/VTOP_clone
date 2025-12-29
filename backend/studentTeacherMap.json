@@ -1,0 +1,39 @@
+[
+  {
+    "teacherEmail": "mathsir@gmail.com",
+    "subjects": ["Maths"],
+    "students": [
+      "student1@gmail.com",
+      "student2@gmail.com",
+      "student3@gmail.com"
+    ]
+  },
+  {
+    "teacherEmail": "chemsir@gmail.com",
+    "subjects": ["chemistry"],
+    "students": [
+      "student1@gmail.com",
+      "student2@gmail.com",
+      "student3@gmail.com"
+    ]
+  },
+  {
+    "teacherEmail": "cssir@gmail.com",
+    "subjects": ["Computer Science"],
+    "students": [
+      "student1@gmail.com",
+      "student2@gmail.com",
+      "student3@gmail.com"
+    ]
+  },
+  {
+    "teacherEmail": "physir@gmail.com",
+    "subjects": ["Physics"],
+    "students": [
+      "student1@gmail.com",
+      "student2@gmail.com",
+      "student3@gmail.com"
+    ]
+  }
+]
+

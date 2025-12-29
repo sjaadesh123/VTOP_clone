@@ -1,0 +1,20 @@
+[
+  {
+    "email": "student1@gmail.com",
+    "subjects": [],
+    "totalCredits": 0,
+    "registeredAt": "2025-12-28T21:09:50.506Z"
+  },
+  {
+    "email": "student2@gmail.com",
+    "subjects": [],
+    "totalCredits": 0,
+    "registeredAt": "2025-12-28T20:47:27.077Z"
+  },
+  {
+    "email": "student3@gmail.com",
+    "subjects": [],
+    "totalCredits": 0,
+    "registeredAt": "2025-12-29T05:43:27.987Z"
+  }
+]
